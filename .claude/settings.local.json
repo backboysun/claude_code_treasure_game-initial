@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"C:\\\\Users\\\\1792\\\\claude_code_treasure_game-initial\\\\server\\\\routes\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\1792\\\\claude_code_treasure_game-initial\\\\server\\\\middleware\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\1792\\\\claude_code_treasure_game-initial\\\\src\\\\api\")",
+      "Bash(npm run *)",
+      "Bash(timeout 8 tsx server/index.ts)",
+      "Bash(exit 0)"
+    ]
+  }
+}
